@@ -1,7 +1,6 @@
 import streamlit as st
 from pypdf import PdfReader
 from google import genai
-import os
 
 st.set_page_config(page_title="Candidate Matcher AI", layout="wide")
 
